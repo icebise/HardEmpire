@@ -1,0 +1,27 @@
+[
+    {
+        "name": "Hardcore Empire",
+        "leaderName": "Ascetic",
+        "adjective": ["Hardcore"],
+        "preferredVictoryType": "Scientific",
+        "startIntroPart1": "Welcome to your empire! Your cities face a -20% penalty to all key yields for an extra challenge.",
+        "neutralHello": "Greetings.",
+        "hateHello": "What do you want?",
+        "tradeRequest": "Let us make a deal.",
+        "outerColor": [139, 0, 0],
+        "innerColor": [240, 240, 240],
+        "uniqueName": "Harsh Conditions",
+        "uniques": [
+            "[-20]% [Science] [in all cities]",
+            "[-20]% [Production] [in all cities]",
+            "[-20]% [Food] [in all cities]",
+            "[-20]% [Gold] [in all cities]",
+            "[-20]% [Culture] [in all cities]",
+            "[-20]% [Faith] [in all cities]"
+        ],
+        "cities": [
+            "Citadel", "Bastion", "Outpost", "Frontier", "Holdfast",
+            "Redoubt", "Garrison", "Watchtower", "Stronghold", "Vanguard"
+        ]
+    }
+]
