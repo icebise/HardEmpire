@@ -1,8 +1,9 @@
-[
+[[
     {
         "name": "Hardcore Empire",
         "leaderName": "Ascetic",
         "adjective": ["Hardcore"],
+        "startBias": ["Desert", "Coast"],
         "preferredVictoryType": "Scientific",
         "startIntroPart1": "Welcome to your empire! Your cities face a -20% penalty to all key yields for an extra challenge.",
         "neutralHello": "Greetings.",
@@ -25,3 +26,4 @@
         ]
     }
 ]
+
